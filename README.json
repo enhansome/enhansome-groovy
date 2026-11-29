@@ -542,7 +542,7 @@
             "id": 1161862,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:58:03Z",
+            "last_commit": "2026-11-28T06:31:15Z",
             "open_issues": 208,
             "owner": "spockframework",
             "repo": "spock",
@@ -611,7 +611,7 @@
             "open_issues": 16,
             "owner": "betamaxteam",
             "repo": "betamax",
-            "stars": 472,
+            "stars": 471,
             "topics": []
           },
           "first_seen": "2026-08-28T05:03:19.177Z"
@@ -1075,7 +1075,7 @@
             "open_issues": 196,
             "owner": "remkop",
             "repo": "picocli",
-            "stars": 5459,
+            "stars": 5458,
             "topics": [
               "annotations",
               "ansi",
@@ -1235,7 +1235,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:01:42.844Z",
+    "last_updated": "2026-11-29T01:48:53.211Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome groovy libraries, frameworks and resources",
