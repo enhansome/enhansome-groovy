@@ -1072,10 +1072,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-08-16T07:51:55Z",
-            "open_issues": 196,
+            "open_issues": 197,
             "owner": "remkop",
             "repo": "picocli",
-            "stars": 5458,
+            "stars": 5460,
             "topics": [
               "annotations",
               "ansi",
@@ -1235,7 +1235,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:48:53.211Z",
+    "last_updated": "2026-11-30T02:23:19.768Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome groovy libraries, frameworks and resources",
@@ -1247,7 +1247,7 @@
       "open_issues": 2,
       "owner": "kdabir",
       "repo": "awesome-groovy",
-      "stars": 744,
+      "stars": 745,
       "topics": [
         "awesome",
         "groovy",
